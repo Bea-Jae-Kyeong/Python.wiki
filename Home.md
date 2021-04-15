@@ -27,9 +27,16 @@ Welcome to the Python wiki!
 * a.remove(1)와 del(a[1])
 * remove는 값1을 지우고, del는 위치 기반으로 위치 1의 값을 지움
 
+* 리스트는 top지원안됨. 임의로 지정해야함.
+* chr()는 숫자를 문자로, ord()는 문자를 숫자로 변경
+
 * 가장 많이 쓰는 함수 : sort(), index(), del(), len()
 * a[-1]는 뒤에서부터 가져옴
 * 리스트는 [] 튜플은 () 튜플은 값을 고정으로 가져감.
+
+## Dictionary
 * 딕셔너리 {키:값, 키:값...} 매핑을 위한 함수 마치 데이터베이스 처럼
 * 딕셔너리 값에 접근하기 위해선 student.get('키')또는 student['키']
 * keys(), values(), items()
+* 선언: p=dict()
+
