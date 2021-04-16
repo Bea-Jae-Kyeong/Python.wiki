@@ -40,3 +40,8 @@ Welcome to the Python wiki!
 * keys(), values(), items()
 * 선언: p=dict()
 
+# 4. 함수
+* def func(a):
+* func(b)
+* 순차지향: 전부 실행, 객체지향: main 함수만 실행
+* a.replace(" ","")
